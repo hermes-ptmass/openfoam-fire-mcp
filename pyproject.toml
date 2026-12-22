@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openfoam-fire-mcp"
+version = "0.1.0"
+description = "MCP server connecting Antigravity to OpenFOAM for industrial Jet Fire, Flash Fire, and Pool Fire CFD simulations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+openfoam-fire-mcp = "openfoam_fire_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/openfoam_fire_mcp"]

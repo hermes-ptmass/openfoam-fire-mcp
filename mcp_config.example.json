@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "openfoam-fire": {
+      "command": "/ABSOLUTE/PATH/TO/openfoam-fire-mcp/.venv/bin/python",
+      "args": ["-m", "openfoam_fire_mcp.server"],
+      "env": {
+        "OPENFOAM_MODE": "auto",
+        "OPENFOAM_WORKSPACE": "/ABSOLUTE/PATH/TO/openfoam-fire-cases",
+        "OPENFOAM_DOCKER_IMAGE": "opencfd/openfoam-default"
+      }
+    }
+  }
+}
